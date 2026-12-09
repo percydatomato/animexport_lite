@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# animexport lite: personal / generated files
+animexport_settings.json
+animexport_log.txt
+*.bak_*
+.cache/
+out/
+*.z64
+*.blend1
