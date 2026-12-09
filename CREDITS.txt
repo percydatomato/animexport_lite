@@ -1,0 +1,51 @@
+animexport lite - credits and licenses
+=======================================
+
+This tool is free software, licensed under the GNU General Public License
+version 3 (GPL-3.0) - see LICENSE. You may share and change it under the same
+license; keep this file and LICENSE with every copy.
+
+It builds on the work of others:
+
+* Ultimate No Mercy (GPL-3.0)
+  https://github.com/shadynightinteractive/ultimate-no-mercy
+  The skeleton/bone maths in vendor/akiport/skelgeom.py is a Python port of
+  its arcade_bones.cpp / skel.c (the game's own bone code, decompiled).
+
+* VPW Studio (MIT) - Copyright (c) 2018-2023 freem, (c) 2021-2023 AKI Club
+  https://github.com/AKI-Club/VPWStudio
+  vendor/akiport/data/ftdb_no_mercy.txt is VPW Studio's FileTableDB/NoMercy.txt
+  (file names / move list), and parts of vendor/akiport follow its ROM readers.
+  Its license notice, as it requires:
+
+---------------------------------------------------------------------------
+MIT License
+
+Copyright © 2018-2023 freem
+Copyright © 2021-2023 AKI Club
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+---------------------------------------------------------------------------
+
+* AKI Anvil by Marty Monero - reference only (no code copied): its articles and
+  editor documented the AKI animation, skeleton and Toki timing formats this
+  tool reads and writes.
+
+WWF No Mercy is (c) THQ / Asmik Ace / AKI. No game data is included: you need
+your own ROM.
